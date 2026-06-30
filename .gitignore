@@ -1,16 +1,31 @@
 # Build outputs
 build/
+bin/
+obj/
 dist/
 out/
+*.o
+*.a
+*.so
+*.exe
+*.dll
+autom4te.cache/
+config.status
+config.log
 
 # Dependencies
 node_modules/
 
 # IDE
 .vscode/
+.idea/
 
 # Logs
 *.log
+.env*
 
 # macOS
 .DS_Store
+Thumbs.db
+*.tmp
+*.swp

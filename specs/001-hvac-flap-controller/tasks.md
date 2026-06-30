@@ -26,15 +26,15 @@
 
 **Purpose**: Initialize the C17 project structure and build/test entry points.
 
-- [ ] T001 Create CMake project with C17 library, demo executable, unit test executable, and CTest registration in `CMakeLists.txt`
-- [ ] T002 [P] Create public controller interface skeleton in `include/hvac_flap_controller.h`
-- [ ] T003 [P] Create controller implementation skeleton in `src/hvac_flap_controller.c`
-- [ ] T004 [P] Create position helper implementation skeleton in `src/hvac_flap_positions.c`
-- [ ] T005 [P] Create simulation implementation skeleton in `src/hvac_flap_simulation.c`
-- [ ] T006 [P] Create transition log implementation skeleton in `src/hvac_flap_log.c`
-- [ ] T007 [P] Create demonstration entry point skeleton in `src/main.c`
-- [ ] T008 [P] Create unit test harness skeleton in `tests/test_hvac_flap_controller.c`
-- [ ] T009 [P] Create POC documentation skeleton in `docs/hvac-flap-controller.md`
+- [X] T001 Create CMake project with C17 library, demo executable, unit test executable, and CTest registration in `CMakeLists.txt`
+- [X] T002 [P] Create public controller interface skeleton in `include/hvac_flap_controller.h`
+- [X] T003 [P] Create controller implementation skeleton in `src/hvac_flap_controller.c`
+- [X] T004 [P] Create position helper implementation skeleton in `src/hvac_flap_positions.c`
+- [X] T005 [P] Create simulation implementation skeleton in `src/hvac_flap_simulation.c`
+- [X] T006 [P] Create transition log implementation skeleton in `src/hvac_flap_log.c`
+- [X] T007 [P] Create demonstration entry point skeleton in `src/main.c`
+- [X] T008 [P] Create unit test harness skeleton in `tests/test_hvac_flap_controller.c`
+- [X] T009 [P] Create POC documentation skeleton in `docs/hvac-flap-controller.md`
 
 ---
 
@@ -44,12 +44,12 @@
 
 **Critical**: No user story work can begin until this phase is complete.
 
-- [ ] T010 Define flap position, request result, controller state, and transition record types in `include/hvac_flap_controller.h`
-- [ ] T011 Define public operations for initialize, request position, get current position, and get transition history in `include/hvac_flap_controller.h`
-- [ ] T012 Implement deterministic transition record append/count/access primitives in `src/hvac_flap_log.c`
-- [ ] T013 Implement controller initialization with a known supported initial position in `src/hvac_flap_controller.c`
-- [ ] T014 Implement basic current-position query behavior in `src/hvac_flap_controller.c`
-- [ ] T015 Wire all shared source files into the library and test targets in `CMakeLists.txt`
+- [X] T010 Define flap position, request result, controller state, and transition record types in `include/hvac_flap_controller.h`
+- [X] T011 Define public operations for initialize, request position, get current position, and get transition history in `include/hvac_flap_controller.h`
+- [X] T012 Implement deterministic transition record append/count/access primitives in `src/hvac_flap_log.c`
+- [X] T013 Implement controller initialization with a known supported initial position in `src/hvac_flap_controller.c`
+- [X] T014 Implement basic current-position query behavior in `src/hvac_flap_controller.c`
+- [X] T015 Wire all shared source files into the library and test targets in `CMakeLists.txt`
 
 **Checkpoint**: Build succeeds, the test executable runs, and a controller can be initialized and queried for its current position.
 
@@ -63,16 +63,16 @@
 
 ### Tests for User Story 1
 
-- [ ] T016 [US1] Add unit tests for all five supported position requests and resulting current positions in `tests/test_hvac_flap_controller.c`
-- [ ] T017 [US1] Add unit test for same-position accepted no-op behavior in `tests/test_hvac_flap_controller.c`
+- [X] T016 [US1] Add unit tests for all five supported position requests and resulting current positions in `tests/test_hvac_flap_controller.c`
+- [X] T017 [US1] Add unit test for same-position accepted no-op behavior in `tests/test_hvac_flap_controller.c`
 
 ### Implementation for User Story 1
 
-- [ ] T018 [P] [US1] Implement supported position name parsing and whitespace trimming in `src/hvac_flap_positions.c`
-- [ ] T019 [P] [US1] Implement simulated movement outcome for accepted different-position requests in `src/hvac_flap_simulation.c`
-- [ ] T020 [US1] Implement accepted request handling, current-position update, and same-position no-op handling in `src/hvac_flap_controller.c`
-- [ ] T021 [US1] Record accepted movement and accepted no-op transition records from valid requests in `src/hvac_flap_controller.c`
-- [ ] T022 [US1] Print valid request outcomes and current positions in the demonstration flow in `src/main.c`
+- [X] T018 [P] [US1] Implement supported position name parsing and whitespace trimming in `src/hvac_flap_positions.c`
+- [X] T019 [P] [US1] Implement simulated movement outcome for accepted different-position requests in `src/hvac_flap_simulation.c`
+- [X] T020 [US1] Implement accepted request handling, current-position update, and same-position no-op handling in `src/hvac_flap_controller.c`
+- [X] T021 [US1] Record accepted movement and accepted no-op transition records from valid requests in `src/hvac_flap_controller.c`
+- [X] T022 [US1] Print valid request outcomes and current positions in the demonstration flow in `src/main.c`
 
 **Checkpoint**: User Story 1 is independently functional and testable through unit tests and the demonstration executable.
 
@@ -86,15 +86,15 @@
 
 ### Tests for User Story 2
 
-- [ ] T023 [US2] Add unit tests for unsupported, empty, malformed, and differently cased position requests in `tests/test_hvac_flap_controller.c`
-- [ ] T024 [US2] Add unit test confirming invalid requests preserve the previous current position in `tests/test_hvac_flap_controller.c`
+- [X] T023 [US2] Add unit tests for unsupported, empty, malformed, and differently cased position requests in `tests/test_hvac_flap_controller.c`
+- [X] T024 [US2] Add unit test confirming invalid requests preserve the previous current position in `tests/test_hvac_flap_controller.c`
 
 ### Implementation for User Story 2
 
-- [ ] T025 [US2] Implement invalid position rejection results in `src/hvac_flap_positions.c`
-- [ ] T026 [US2] Preserve current controller state after invalid requests in `src/hvac_flap_controller.c`
-- [ ] T027 [US2] Record rejected request transition records with rejected value and preserved position in `src/hvac_flap_controller.c`
-- [ ] T028 [US2] Print invalid request failure outcome and preserved current position in `src/main.c`
+- [X] T025 [US2] Implement invalid position rejection results in `src/hvac_flap_positions.c`
+- [X] T026 [US2] Preserve current controller state after invalid requests in `src/hvac_flap_controller.c`
+- [X] T027 [US2] Record rejected request transition records with rejected value and preserved position in `src/hvac_flap_controller.c`
+- [X] T028 [US2] Print invalid request failure outcome and preserved current position in `src/main.c`
 
 **Checkpoint**: User Stories 1 and 2 both work independently and invalid requests cannot corrupt controller state.
 
@@ -108,14 +108,14 @@
 
 ### Tests for User Story 3
 
-- [ ] T029 [US3] Add unit tests for current-position reporting after mixed request sequences in `tests/test_hvac_flap_controller.c`
-- [ ] T030 [US3] Add unit tests for chronological transition history fields and sequence numbers in `tests/test_hvac_flap_controller.c`
+- [X] T029 [US3] Add unit tests for current-position reporting after mixed request sequences in `tests/test_hvac_flap_controller.c`
+- [X] T030 [US3] Add unit tests for chronological transition history fields and sequence numbers in `tests/test_hvac_flap_controller.c`
 
 ### Implementation for User Story 3
 
-- [ ] T031 [US3] Implement transition history access with chronological ordering in `src/hvac_flap_log.c`
-- [ ] T032 [US3] Expose transition history through public controller operations in `src/hvac_flap_controller.c`
-- [ ] T033 [US3] Print ordered transition history in the demonstration flow in `src/main.c`
+- [X] T031 [US3] Implement transition history access with chronological ordering in `src/hvac_flap_log.c`
+- [X] T032 [US3] Expose transition history through public controller operations in `src/hvac_flap_controller.c`
+- [X] T033 [US3] Print ordered transition history in the demonstration flow in `src/main.c`
 
 **Checkpoint**: User Stories 1, 2, and 3 are independently functional and observable through current-state and transition-history output.
 
@@ -129,15 +129,15 @@
 
 ### Tests for User Story 4
 
-- [ ] T034 [US4] Add unit test coverage summary assertions or named test cases for every documented edge case in `tests/test_hvac_flap_controller.c`
-- [ ] T035 [US4] Add a quickstart validation test target or CTest label for the full POC behavior in `CMakeLists.txt`
+- [X] T034 [US4] Add unit test coverage summary assertions or named test cases for every documented edge case in `tests/test_hvac_flap_controller.c`
+- [X] T035 [US4] Add a quickstart validation test target or CTest label for the full POC behavior in `CMakeLists.txt`
 
 ### Implementation for User Story 4
 
-- [ ] T036 [P] [US4] Complete POC documentation with purpose, non-production scope, supported positions, validation behavior, logging behavior, and commands in `docs/hvac-flap-controller.md`
-- [ ] T037 [US4] Add a source responsibility map matching the planned modules in `docs/hvac-flap-controller.md`
-- [ ] T038 [P] [US4] Ensure demonstration output states this is a learning POC and not a production automotive HVAC controller in `src/main.c`
-- [ ] T039 [US4] Verify the implemented source layout matches the plan structure in `specs/001-hvac-flap-controller/plan.md`
+- [X] T036 [P] [US4] Complete POC documentation with purpose, non-production scope, supported positions, validation behavior, logging behavior, and commands in `docs/hvac-flap-controller.md`
+- [X] T037 [US4] Add a source responsibility map matching the planned modules in `docs/hvac-flap-controller.md`
+- [X] T038 [P] [US4] Ensure demonstration output states this is a learning POC and not a production automotive HVAC controller in `src/main.c`
+- [X] T039 [US4] Verify the implemented source layout matches the plan structure in `specs/001-hvac-flap-controller/plan.md`
 
 **Checkpoint**: The POC can be reviewed, tested, and demonstrated as a complete Spec Kit learning artifact.
 
@@ -147,14 +147,14 @@
 
 **Purpose**: Final verification and cleanup across all user stories.
 
-- [ ] T040 [P] Run formatting and remove avoidable compiler warnings in `include/hvac_flap_controller.h`
-- [ ] T041 [P] Run formatting and remove avoidable compiler warnings in `src/hvac_flap_controller.c`
-- [ ] T042 [P] Run formatting and remove avoidable compiler warnings in `src/hvac_flap_positions.c`
-- [ ] T043 [P] Run formatting and remove avoidable compiler warnings in `src/hvac_flap_simulation.c`
-- [ ] T044 [P] Run formatting and remove avoidable compiler warnings in `src/hvac_flap_log.c`
-- [ ] T045 [P] Run formatting and remove avoidable compiler warnings in `tests/test_hvac_flap_controller.c`
-- [ ] T046 Validate build and tests using the commands in `specs/001-hvac-flap-controller/quickstart.md`
-- [ ] T047 Update quickstart expected outcomes if implementation output wording differs while preserving behavior in `specs/001-hvac-flap-controller/quickstart.md`
+- [X] T040 [P] Run formatting and remove avoidable compiler warnings in `include/hvac_flap_controller.h`
+- [X] T041 [P] Run formatting and remove avoidable compiler warnings in `src/hvac_flap_controller.c`
+- [X] T042 [P] Run formatting and remove avoidable compiler warnings in `src/hvac_flap_positions.c`
+- [X] T043 [P] Run formatting and remove avoidable compiler warnings in `src/hvac_flap_simulation.c`
+- [X] T044 [P] Run formatting and remove avoidable compiler warnings in `src/hvac_flap_log.c`
+- [X] T045 [P] Run formatting and remove avoidable compiler warnings in `tests/test_hvac_flap_controller.c`
+- [X] T046 Validate build and tests using the commands in `specs/001-hvac-flap-controller/quickstart.md`
+- [X] T047 Update quickstart expected outcomes if implementation output wording differs while preserving behavior in `specs/001-hvac-flap-controller/quickstart.md`
 
 ---
 
@@ -242,3 +242,7 @@ ctest --test-dir build --output-on-failure
 - [US1], [US2], [US3], and [US4] labels map directly to the user stories in [spec.md](./spec.md).
 - Keep the implementation scoped to one simulated actuator and five supported positions.
 - Avoid adding hardware integration, persistent storage, or production automotive safety behavior.
+
+## Phase 8: Convergence
+
+- [X] T048 Add transition-history capacity/overflow handling and tests so accepted requests never change current position without a required transition record, and rejected requests preserve state while recording the failure per FR-011, FR-012, SC-003, and SC-004 (partial)
