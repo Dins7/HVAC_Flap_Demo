@@ -1,0 +1,16 @@
+# Build outputs
+build/
+dist/
+out/
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store

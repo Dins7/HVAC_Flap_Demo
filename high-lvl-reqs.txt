@@ -1,0 +1,23 @@
+Feature:
+HVAC Flap Controller
+
+Objective:
+Develop a proof-of-concept HVAC flap controller demonstrating the GitHub Spec Kit workflow with Codex CLI.
+
+Requirements:
+
+- Control one HVAC flap actuator.
+- Support five flap positions:
+  - FACE
+  - FACE_FEET
+  - FEET
+  - FEET_DEFROST
+  - DEFROST
+- Simulate actuator movement.
+- Validate requested positions.
+- Reject invalid requests.
+- Provide current flap position.
+- Log state transitions.
+- Use modular C architecture.
+- Include unit tests.
+- Generate documentation.
